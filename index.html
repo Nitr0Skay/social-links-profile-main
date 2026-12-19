@@ -47,9 +47,22 @@
     article {
       background-color: var(--grey800);
 
-      width: 21.25rem;
-      height: 34rem;
+      width: 24rem;
+      height: 38rem;
       padding: 2rem 1.5rem;
+    }
+
+    header::before {
+      display: block;
+      content: '';
+      width: 6rem;
+      height: 6rem;
+      margin: 0 50%;
+      transform:translateX(-50%);
+      border-radius: 50%;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-image: url("assets/images/avatar-jessica.jpeg");
     }
 
     body {
